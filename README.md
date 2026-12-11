@@ -1,16 +1,26 @@
-## Hi there 👋
+# Abinash S
 
-<!--
-**abinashs2008-create/abinashs2008-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AIML Undergraduate at **Government College of Technology, Coimbatore** (Class of 2029) — targeting **Applied / Agentic AI Engineer** and **MLOps** roles.<br>
+Building leak-free ML inference services, automated regime-modeling pipelines, and fault-tolerant AI & CLI automation.
 
-Here are some ideas to get you started:
+## Featured Public Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [ml-fastapi-pipeline](https://github.com/abinashs2008-create/ml-fastapi-pipeline) [![ml-fastapi-pipeline CI](https://github.com/abinashs2008-create/ml-fastapi-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/abinashs2008-create/ml-fastapi-pipeline/actions/workflows/ci.yml)
+Leak-free `scikit-learn` `ColumnTransformer` pipeline paired with **FastAPI** and **Pydantic v2**, packaged in a **non-root Docker** container with automated **pytest** CI (`ci.yml`).
+
+### [nifty-regime-engine](https://github.com/abinashs2008-create/nifty-regime-engine) [![nifty-regime-engine daily_regime CI](https://github.com/abinashs2008-create/nifty-regime-engine/actions/workflows/daily_regime.yml/badge.svg)](https://github.com/abinashs2008-create/nifty-regime-engine/actions/workflows/daily_regime.yml)
+Automated daily **8:45 AM IST** **4-state GMM** Nifty 50 macro regime engine with scheduled CI (`daily_regime.yml`) and a **[Live Mobile Dashboard](https://abinashs2008-create.github.io/nifty-regime-engine/)**.
+
+## Private Automation & Tooling
+
+- **End-to-End Pure-AI YouTube Video Pipeline** — Automated video pipeline built with **FFmpeg** sync and **circuit breakers**.
+- **Google Apps Script IPO Screener** — Automated screener backed by a zero-dependency `node --test` suite.
+- **Termux Media CLI Tools** — Termux-ready **FFmpeg** and subtitle processing CLI utilities.
+
+## Technical Stack
+
+| Area | Stack |
+| :--- | :--- |
+| **ML / AI** | Python, scikit-learn (`ColumnTransformer`), GMM, AI Video Pipelines |
+| **Backend & Infra** | FastAPI, Pydantic v2, Docker (non-root), pytest, GitHub Actions, GitHub Pages |
+| **Automation & Data** | Google Apps Script, Node.js (`node --test`), FFmpeg, Termux CLI |
